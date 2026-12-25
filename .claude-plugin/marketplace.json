@@ -1,0 +1,12 @@
+{
+  "name": "maketrue-kloni",
+  "description": "The Kloni plugin for Claude",
+  "owner": { "name": "maketrue.co" },
+  "plugins": [
+    {
+      "name": "kloni",
+      "source": "./",
+      "description": "Turn transcripts, documents, research and plans into mind maps in Kloni, the mind-mapping app for Mac."
+    }
+  ]
+}

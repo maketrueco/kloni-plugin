@@ -1,0 +1,10 @@
+{
+  "name": "kloni",
+  "displayName": "Kloni",
+  "version": "0.1.2",
+  "description": "Turn transcripts, documents, research and plans into mind maps in Kloni, the mind-mapping app for Mac.",
+  "author": { "name": "maketrue.co", "url": "https://kloni.app" },
+  "homepage": "https://kloni.app",
+  "repository": "https://github.com/maketrueco/kloni-plugin",
+  "license": "MIT"
+}
